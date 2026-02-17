@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Academic Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Header with Web Logo -->
+<div class="header">
+  <img 
+    src="https://www.brainwareuniversity.ac.in/images/logo.png"
+    alt="Brainware University Logo"
+    class="logo"
+  >
+  <div>
+    <h1>Academic Monitoring Dashboard</h1>
+    <p>Brainware University</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Add Observation Form -->
+  <div class="card full">
+    <h2>📝 Add Observation</h2>
+
+    <form id="dataForm" class="form-grid">
+
+      <input type="date" id="date" required>
+      <input type="time" id="time" required>
+
+      <input type="text" id="observer" placeholder="Observed by (Your Name)" required>
+      <input type="text" id="mobile" placeholder="Your Mobile No." required>
+
+      <input type="text" id="building" placeholder="Building No. / Area" required>
+      <input type="text" id="room" placeholder="Room No / Location">
+
+      <input type="text" id="person" placeholder="Faculty / Student / Person Involved">
+      <input type="text" id="department" placeholder="Open (Department)" required>
+
+      <textarea id="issue" placeholder="Issue Identified"></textarea>
+
+      <input type="text" id="upload" placeholder="Upload Photograph / Video / Document Link">
+
+      <input type="date" id="actionDate">
+      <textarea id="actionHOD" placeholder="Action Taken By HoD"></textarea>
+
+      <textarea id="remarkDean" placeholder="Remark by Dean (If any)"></textarea>
+
+      <button type="submit">Add Observation</button>
+    </form>
+  </div>
+
+  <!-- Charts -->
+  <div class="card">
+    <h2>🏢 Observations by Building</h2>
+    <canvas id="buildingChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>🏫 Observations by Department</h2>
+    <canvas id="departmentChart"></canvas>
+  </div>
+
+  <div class="card full">
+    <h2>📈 Observations Over Time</h2>
+    <canvas id="timeChart"></canvas>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
